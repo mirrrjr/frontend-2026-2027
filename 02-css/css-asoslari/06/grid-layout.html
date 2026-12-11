@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .container {
+                display: grid;
+                grid-template-columns: 300px 1fr;
+                grid-template-rows: 100vh;
+                gap: 10px;
+            }
+            aside {
+                flex-grow: 0;
+                background-color: blue;
+            }
+            main {
+                background-color: blue;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <aside></aside>
+            <main></main>
+        </div>
+    </body>
+</html>

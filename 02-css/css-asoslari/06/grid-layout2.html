@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .page {
+                display: grid;
+                grid-template-columns: 220px 1fr;
+                grid-template-rows: auto 1fr auto;
+                grid-template-areas:
+                    "header  header"
+                    "sidebar main"
+                    "footer  footer";
+                min-height: 100vh;
+                gap: 12px;
+            }
+
+            .header {
+                grid-area: header;
+                background-color: red;
+            }
+            .sidebar {
+                grid-area: sidebar;
+                background-color: red;
+            }
+            .main {
+                grid-area: main;
+                background-color: red;
+            }
+            .footer {
+                grid-area: footer;
+                background-color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="page">
+            <header class="header">Header</header>
+            <aside class="sidebar">Sidebar</aside>
+            <main class="main">Main</main>
+            <footer class="footer">Footer</footer>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .container {
+                display: grid;
+                /*grid-template-columns: repeat(3, 300px);*/
+                /*grid-template-rows: repeat(3, 300px);*/
+                grid-auto-columns: 300px;
+                grid-auto-rows: 300px;
+                grid-auto-flow: column;
+
+                gap: 1em;
+                /*justify-items: center;*/
+                /*align-items: center;*/
+
+                /*justify-content: center;*/
+                /*align-content: center;*/
+                /*height: 100vh;*/
+            }
+            .box {
+                width: 100px;
+                height: 100px;
+                background-color: red;
+                padding: 2em;
+                font-size: 1.5rem;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="box">item 1</div>
+            <div class="box">item 2</div>
+            <div class="box">item 3</div>
+            <div class="box">item 4</div>
+            <div class="box">item 4</div>
+            <div class="box">item 4</div>
+            <div class="box">item 4</div>
+            <div class="box">item 4</div>
+            <div class="box">item 4</div>
+        </div>
+    </body>
+</html>
